@@ -1,4 +1,4 @@
-FROM python:3.11-slim
+FROM python:3.12-slim
 
 ARG BRANCH=main
 
@@ -13,4 +13,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 EXPOSE 8080
 ENTRYPOINT ["streamlit", "run", "app.py", "--server.port","8080"]
-CMD ["bedrock_claudev2"]
+CMD ["bedrock_claudev3_sonnet"]
